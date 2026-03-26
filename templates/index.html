@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+{% block title %}Dashboard — Job Portal{% endblock %}
+{% block content %}
+<h2 class="page-title">Dashboard</h2>
+
+<div class="stats-row">
+    <div class="stat-card">
+        <div class="label">Total jobs</div>
+        <div class="value">{{ total }}</div>
+    </div>
+    <div class="stat-card">
+        <div class="label">Pass</div>
+        <div class="value" style="color: #22c55e;">{{ pass_count }}</div>
+    </div>
+    <div class="stat-card">
+        <div class="label">Flagged</div>
+        <div class="value" style="color: #f59e0b;">{{ flag_count }}</div>
+    </div>
+    <div class="stat-card">
+        <div class="label">Failed</div>
+        <div class="value" style="color: #ef4444;">{{ fail_count }}</div>
+    </div>
+    <div class="stat-card">
+        <div class="label">On-chain</div>
+        <div class="value" style="color: #2563eb;">{{ logged_count }}</div>
+    </div>
+</div>
+
+<div class="card">
+    <h2>Jobs by source</h2>
+    {% if source_counts %}
+    <table>
+        <thead>
+            <tr>
+                <th>Source</th>
+                <th>Count</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for row in source_counts %}
+            <tr>
+                <td><span class="source-label">{{ row[0] }}</span></td>
+                <td>{{ row[1] }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    {% else %}
+    <div class="empty-state">
+        <p>No jobs ingested yet. Run <code>python scripts/run_ingestion.py</code> to get started.</p>
+    </div>
+    {% endif %}
+</div>
+{% endblock %}

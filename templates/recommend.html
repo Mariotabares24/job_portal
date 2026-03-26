@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% block title %}Recommendations — Job Portal{% endblock %}
+{% block content %}
+<h2 class="page-title">Recommendations</h2>
+
+<div class="card">
+    <h2>Your profile</h2>
+    <form method="post" action="{{ url_for('recommend_page') }}">
+        <div class="form-group">
+            <label for="skills">Skills</label>
+            <input type="text" id="skills" name="skills" value="{{ profile.skills }}" placeholder="Python, SQL, machine learning">
+            <div class="form-hint">Comma-separated</div>
+        </div>
+        <div class="form-group">
+            <label for="interests">Interests</label>
+            <input type="text" id="interests" name="interests" value="{{ profile.interests }}" placeholder="backend development, research">
+            <div class="form-hint">Comma-separated</div>
+        </div>
+        <div class="form-group">
+            <label for="location">Preferred location</label>
+            <input type="text" id="location" name="location" value="{{ profile.location }}" placeholder="Chicago, IL">
+        </div>
+        <div class="form-group">
+            <label for="keywords">Keywords</label>
+            <input type="text" id="keywords" name="keywords" value="{{ profile.keywords }}" placeholder="internship, entry level">
+            <div class="form-hint">Comma-separated</div>
+        </div>
+        <div style="display: flex; gap: 8px; align-items: center;">
+            <button type="submit" class="btn btn-primary">Get recommendations</button>
+            <label style="font-size: 13px; color: #6b7280;">
+                Top <input type="number" name="top_n" value="10" min="1" max="50" style="width: 50px; font-size: 13px; padding: 4px 6px; border: 1px solid #e5e7eb; border-radius: 4px;"> results
+            </label>
+        </div>
+    </form>
+</div>
+
+{% if results %}
+<div class="card">
+    <h2>Results</h2>
+    {% for r in results %}
+    <div class="rec-item">
+        <span class="rec-rank">#{{ loop.index }}</span>
+        <div class="rec-title">
+            <a href="{{ url_for('job_detail', job_id=r.job_id) }}">{{ r.title or 'Untitled' }}</a>
+        </div>
+        <div class="rec-meta">
+            {{ r.company or 'Unknown' }} &middot; {{ r.location or 'No location' }}
+            &middot; <span class="status-dot {{ r.validation_status or '' }}"></span>{{ r.validation_status or '—' }}
+        </div>
+        <span class="rec-score">Score: {{ r.score }}</span>
+        {% if r.top_terms %}
+        <span class="rec-terms">
+            {% for term in r.top_terms %}
+            <span>{{ term }}</span>
+            {% endfor %}
+        </span>
+        {% endif %}
+    </div>
+    {% endfor %}
+</div>
+{% elif results is not none %}
+<div class="card">
+    <div class="empty-state">
+        <p>Not enough job data to generate recommendations. Run ingestion first.</p>
+    </div>
+</div>
+{% endif %}
+{% endblock %}

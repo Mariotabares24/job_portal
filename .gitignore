@@ -1,0 +1,11 @@
+.env
+.env.local
+__pycache__/
+*.pyc
+*.db
+venv/
+node_modules/
+.pytest_cache/
+blockchain/contract/JobRegistry_abi.json
+blockchain/contract/contract_address.txt
+.claude/
