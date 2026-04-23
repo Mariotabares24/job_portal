@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-04-22T21:48:37.335859",
+  "audit_summary": {
+    "total_sampled": 50,
+    "verified": 50,
+    "tampered": 0,
+    "unlogged": 0,
+    "missing_description": 0,
+    "hash_match_rate": 1.0
+  },
+  "audit_sample_size": 50,
+  "tamper_detection_test": [
+    {
+      "job_id": 220,
+      "tampered_description": "Requisition ID: 293707        Relocation Authorized: None     Telework Type: Full-Time Office/Projec",
+      "integrity_status": "tampered",
+      "hash_match": false,
+      "detected": true
+    },
+    {
+      "job_id": 225,
+      "tampered_description": "ROLE PROFILE ROLE:  Director, Commercial Frontline, Angola & HIMA REPORTS TO: SENIOR DIRECTOR, Franc",
+      "integrity_status": "tampered",
+      "hash_match": false,
+      "detected": true
+    },
+    {
+      "job_id": 35,
+      "tampered_description": "Join a National Top Workplace Named a Top Workplace in the USA and Top Remote Workplace, Kobie is wh",
+      "integrity_status": "tampered",
+      "hash_match": false,
+      "detected": true
+    }
+  ],
+  "tamper_detection_rate": 1.0
+}

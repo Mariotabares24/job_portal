@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% block title %}Recommendations — Job Portal{% endblock %}
+{% block title %}Recommendations - Job Portal{% endblock %}
 {% block content %}
 <h2 class="page-title">Recommendations</h2>
 
@@ -45,7 +45,7 @@
         </div>
         <div class="rec-meta">
             {{ r.company or 'Unknown' }} &middot; {{ r.location or 'No location' }}
-            &middot; <span class="status-dot {{ r.validation_status or '' }}"></span>{{ r.validation_status or '—' }}
+            &middot; <span class="status-dot {{ r.validation_status or '' }}"></span>{{ r.validation_status or '-' }}
         </div>
         <span class="rec-score">Score: {{ r.score }}</span>
         {% if r.top_terms %}

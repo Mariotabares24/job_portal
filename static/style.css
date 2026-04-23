@@ -436,3 +436,171 @@ tbody tr:hover {
 .empty-state p {
     font-size: 14px;
 }
+
+/* ----- Integrity certificate page ----- */
+.back-link {
+    font-size: 13px;
+    color: #6b7280;
+    margin-bottom: 16px;
+    display: inline-block;
+}
+
+.certificate {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    padding: 32px 40px;
+    max-width: 760px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.certificate-header {
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 20px;
+    margin-bottom: 24px;
+}
+
+.certificate-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #6b7280;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.certificate-header h2 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 4px;
+}
+
+.certificate-sub {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.certificate-status {
+    padding: 16px 20px;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    margin-bottom: 24px;
+}
+
+.integrity-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+.integrity-verified { background: #16a34a; }
+.integrity-tampered { background: #dc2626; }
+.integrity-unlogged { background: #6b7280; }
+
+.integrity-text {
+    font-size: 15px;
+    font-weight: 600;
+    vertical-align: middle;
+}
+
+.integrity-text-verified { color: #16a34a; }
+.integrity-text-tampered { color: #dc2626; }
+.integrity-text-unlogged { color: #6b7280; }
+
+.certificate-explainer {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #374151;
+    line-height: 1.6;
+}
+
+.certificate-grid {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 10px 16px;
+    font-size: 13px;
+    margin-bottom: 24px;
+}
+
+.certificate-grid dt {
+    color: #6b7280;
+    font-weight: 500;
+}
+
+.certificate-grid dd {
+    color: #374151;
+}
+
+.certificate-note {
+    color: #9ca3af;
+    font-size: 12px;
+}
+
+.certificate-section {
+    border-top: 1px solid #e5e7eb;
+    padding-top: 20px;
+    margin-top: 20px;
+}
+
+.certificate-section-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #6b7280;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.hash-row {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+}
+
+.hash-label {
+    font-size: 12px;
+    color: #6b7280;
+    width: 140px;
+    flex-shrink: 0;
+}
+
+.hash-value {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 12px;
+    color: #374151;
+    background: #f3f4f6;
+    padding: 4px 8px;
+    border-radius: 4px;
+    word-break: break-all;
+    flex: 1;
+}
+
+.hash-value-long {
+    font-size: 11px;
+}
+
+.hash-match {
+    margin-top: 14px;
+    font-size: 13px;
+    color: #374151;
+}
+
+.certificate-error {
+    color: #dc2626;
+    font-size: 13px;
+}
+
+/* Integrity link on job detail page */
+.integrity-link {
+    display: inline-block;
+    margin-top: 8px;
+    font-size: 13px;
+    color: #2563eb;
+}

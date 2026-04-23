@@ -1,0 +1,104 @@
+{% extends "base.html" %}
+{% block title %}Integrity Certificate - Job {{ report.job_id }}{% endblock %}
+{% block content %}
+<a href="{{ url_for('job_detail', job_id=report.job_id) }}" class="back-link">&larr; Back to job detail</a>
+
+<div class="certificate">
+    <div class="certificate-header">
+        <div class="certificate-label">Integrity Certificate</div>
+        <h2>Job #{{ report.job_id }}</h2>
+        <div class="certificate-sub">{{ report.title or 'Untitled' }} &middot; {{ report.company or 'Unknown company' }}</div>
+    </div>
+
+    <div class="certificate-status">
+        {% if report.integrity_status == 'verified' %}
+            <span class="integrity-dot integrity-verified"></span>
+            <span class="integrity-text integrity-text-verified">Verified</span>
+            <div class="certificate-explainer">
+                The SHA-256 hash of this posting's description, recomputed from the current database,
+                matches the hash that was written to the blockchain at the time of ingestion. The record
+                has not been modified since it was logged.
+            </div>
+        {% elif report.integrity_status == 'tampered' %}
+            <span class="integrity-dot integrity-tampered"></span>
+            <span class="integrity-text integrity-text-tampered">Tampered</span>
+            <div class="certificate-explainer">
+                The current hash of the description in the database does not match the on-chain record.
+                This indicates the stored description was modified after the record was logged to the
+                blockchain. The on-chain hash is the original, immutable reference.
+            </div>
+        {% elif report.integrity_status == 'unlogged' %}
+            <span class="integrity-dot integrity-unlogged"></span>
+            <span class="integrity-text integrity-text-unlogged">Not on chain</span>
+            <div class="certificate-explainer">
+                This job was not logged to the blockchain. No integrity claim can be made for its
+                description. Re-run the chain logging script to include this record.
+            </div>
+        {% else %}
+            <span class="integrity-dot integrity-unlogged"></span>
+            <span class="integrity-text integrity-text-unlogged">Missing description</span>
+            <div class="certificate-explainer">
+                This job has no description stored in the database, so no hash can be computed or
+                verified. This is a coverage gap, not a tamper event.
+            </div>
+        {% endif %}
+    </div>
+
+    <dl class="certificate-grid">
+        <dt>Source</dt>
+        <dd>{{ report.source }}</dd>
+
+        <dt>Ingested</dt>
+        <dd>{{ report.ingestion_timestamp }}</dd>
+
+        <dt>Validation</dt>
+        <dd>
+            <span class="status-dot {{ report.validation_status or '' }}"></span>
+            {{ report.validation_status or '-' }}
+            {% if report.validation_reason %}
+                <span class="certificate-note">({{ report.validation_reason }})</span>
+            {% endif %}
+        </dd>
+
+        <dt>Chain status</dt>
+        <dd>{{ report.chain_log_status or '-' }}</dd>
+    </dl>
+
+    <div class="certificate-section">
+        <div class="certificate-section-label">Hash comparison</div>
+
+        <div class="hash-row">
+            <span class="hash-label">Local (recomputed)</span>
+            <code class="hash-value">{{ report.description_hash_local or '-' }}</code>
+        </div>
+
+        <div class="hash-row">
+            <span class="hash-label">On-chain</span>
+            <code class="hash-value">{{ report.description_hash_onchain or '-' }}</code>
+        </div>
+
+        <div class="hash-match">
+            {% if report.hash_match %}
+                <span class="integrity-dot integrity-verified"></span> Hashes match
+            {% else %}
+                <span class="integrity-dot integrity-tampered"></span> Hashes do not match
+            {% endif %}
+        </div>
+    </div>
+
+    <div class="certificate-section">
+        <div class="certificate-section-label">Transaction</div>
+        <div class="hash-row">
+            <span class="hash-label">TX hash</span>
+            <code class="hash-value hash-value-long">{{ report.tx_hash or '-' }}</code>
+        </div>
+    </div>
+
+    {% if report.error %}
+    <div class="certificate-section certificate-error">
+        <div class="certificate-section-label">Error</div>
+        <div>{{ report.error }}</div>
+    </div>
+    {% endif %}
+</div>
+{% endblock %}

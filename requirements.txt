@@ -1,10 +1,24 @@
+# Ingestion
 feedparser==6.0.12
 requests==2.33.0
 beautifulsoup4==4.14.3
+
+# Config
+python-dotenv==1.2.2
+
+# Blockchain
 web3==7.14.1
 py-solc-x==2.0.5
-scikit-learn==1.8.0
 
-python-dotenv==1.2.2
+# Recommendation
+scikit-learn==1.8.0
+sentence-transformers==5.4.1
+
+# Web interface
 flask==3.1.3
+
+# Architecture diagram (optional, requires Graphviz binary)
+diagrams==0.25.1
+
+# Tests
 pytest==9.0.2

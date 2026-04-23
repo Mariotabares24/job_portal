@@ -41,6 +41,7 @@ def run():
             skipped += 1
             continue
 
+        flagged = row["validation_status"] == "flag"
         try:
             tx_hash = log_job(
                 job_id,
@@ -48,9 +49,10 @@ def run():
                 row["title"],
                 row["company"],
                 desc_hash,
-                row["validation_status"] == "flag",
+                flagged,
             )
-            update_chain_status(conn, job_id, tx_hash, "logged")
+            status = "logged_flagged" if flagged else "logged"
+            update_chain_status(conn, job_id, tx_hash, status)
             logged += 1
         except Exception as e:
             print(f"  [FAIL] Job {job_id}: {e}")

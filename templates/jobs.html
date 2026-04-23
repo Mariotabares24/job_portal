@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% block title %}Jobs — Job Portal{% endblock %}
+{% block title %}Jobs - Job Portal{% endblock %}
 {% block content %}
 <h2 class="page-title">Jobs <span style="font-weight: 400; font-size: 14px; color: #6b7280;">({{ total }})</span></h2>
 
@@ -44,16 +44,16 @@
                         {{ job['title'] or 'Untitled' }}
                     </a>
                 </td>
-                <td class="truncate">{{ job['company'] or '—' }}</td>
-                <td class="truncate">{{ job['location'] or '—' }}</td>
+                <td class="truncate">{{ job['company'] or '-' }}</td>
+                <td class="truncate">{{ job['location'] or '-' }}</td>
                 <td><span class="source-label">{{ job['source'] }}</span></td>
                 <td>
                     <span class="status-dot {{ job['validation_status'] or '' }}"></span>
-                    <span class="status-label">{{ job['validation_status'] or '—' }}</span>
+                    <span class="status-label">{{ job['validation_status'] or '-' }}</span>
                 </td>
                 <td>
                     <span class="status-dot {{ job['chain_log_status'] or '' }}"></span>
-                    <span class="status-label">{{ job['chain_log_status'] or '—' }}</span>
+                    <span class="status-label">{{ job['chain_log_status'] or '-' }}</span>
                 </td>
             </tr>
             {% endfor %}

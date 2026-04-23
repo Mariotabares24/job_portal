@@ -1,0 +1,331 @@
+{
+  "timestamp": "2026-04-23T02:46:21.351843",
+  "consistency_check": {
+    "total_rechecked": 30,
+    "consistent": 30,
+    "changed": 0,
+    "consistency_rate": 1.0,
+    "per_case": [
+      {
+        "job_id": 1,
+        "url": "https://remotive.com/remote-jobs/all-others/content-reviewer-us-2089990",
+        "stored_status": "flag",
+        "recomputed_status": "flag",
+        "recomputed_reason": "ats_domain_mismatch",
+        "consistent": true
+      },
+      {
+        "job_id": 2,
+        "url": "https://remotive.com/remote-jobs/ai-ml/ai-engineer-2089958",
+        "stored_status": "flag",
+        "recomputed_status": "flag",
+        "recomputed_reason": "ats_domain_mismatch",
+        "consistent": true
+      },
+      {
+        "job_id": 3,
+        "url": "https://remotive.com/remote-jobs/finance/crypto-trader-full-training-provided-2088659",
+        "stored_status": "flag",
+        "recomputed_status": "flag",
+        "recomputed_reason": "ats_domain_mismatch",
+        "consistent": true
+      },
+      {
+        "job_id": 4,
+        "url": "https://remotive.com/remote-jobs/customer-service/customer-retention-manager-2088656",
+        "stored_status": "flag",
+        "recomputed_status": "flag",
+        "recomputed_reason": "ats_domain_mismatch",
+        "consistent": true
+      },
+      {
+        "job_id": 5,
+        "url": "https://remotive.com/remote-jobs/customer-service/customer-support-representative-2088655",
+        "stored_status": "flag",
+        "recomputed_status": "flag",
+        "recomputed_reason": "ats_domain_mismatch",
+        "consistent": true
+      },
+      {
+        "job_id": 6,
+        "url": "https://remotive.com/remote-jobs/software-development/senior-independent-ai-engineer-architect-1919266",
+        "stored_status": "flag",
+        "recomputed_status": "flag",
+        "recomputed_reason": "ats_domain_mismatch",
+        "consistent": true
+      },
+      {
+        "job_id": 7,
+        "url": "https://remotive.com/remote-jobs/software-development/senior-independent-software-developer-1919265",
+        "stored_status": "flag",
+        "recomputed_status": "flag",
+        "recomputed_reason": "ats_domain_mismatch",
+        "consistent": true
+      },
+      {
+        "job_id": 8,
+        "url": "https://remotive.com/remote-jobs/software-development/senior-full-stack-react-developer-2088711",
+        "stored_status": "flag",
+        "recomputed_status": "flag",
+        "recomputed_reason": "ats_domain_mismatch",
+        "consistent": true
+      },
+      {
+        "job_id": 9,
+        "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
+        "stored_status": "flag",
+        "recomputed_status": "flag",
+        "recomputed_reason": "ats_domain_mismatch",
+        "consistent": true
+      },
+      {
+        "job_id": 10,
+        "url": "https://remotive.com/remote-jobs/software-development/tech-lead-databricks-data-engineer-2069747",
+        "stored_status": "flag",
+        "recomputed_status": "flag",
+        "recomputed_reason": "ats_domain_mismatch",
+        "consistent": true
+      },
+      {
+        "job_id": 11,
+        "url": "https://remotive.com/remote-jobs/all-others/online-data-analyst-united-states-2088710",
+        "stored_status": "flag",
+        "recomputed_status": "flag",
+        "recomputed_reason": "ats_domain_mismatch",
+        "consistent": true
+      },
+      {
+        "job_id": 12,
+        "url": "https://remotive.com/remote-jobs/marketing/office-assistant-1680495",
+        "stored_status": "flag",
+        "recomputed_status": "flag",
+        "recomputed_reason": "ats_domain_mismatch",
+        "consistent": true
+      },
+      {
+        "job_id": 13,
+        "url": "https://remotive.com/remote-jobs/software-development/senior-staff-software-engineer-php-ts-rust-kotlin-m-w-d-2088708",
+        "stored_status": "flag",
+        "recomputed_status": "flag",
+        "recomputed_reason": "ats_domain_mismatch",
+        "consistent": true
+      },
+      {
+        "job_id": 14,
+        "url": "https://remotive.com/remote-jobs/software-development/ios-developer-1956455",
+        "stored_status": "flag",
+        "recomputed_status": "flag",
+        "recomputed_reason": "ats_domain_mismatch",
+        "consistent": true
+      },
+      {
+        "job_id": 15,
+        "url": "https://remotive.com/remote-jobs/software-development/senior-frontend-developer-2088707",
+        "stored_status": "flag",
+        "recomputed_status": "flag",
+        "recomputed_reason": "ats_domain_mismatch",
+        "consistent": true
+      },
+      {
+        "job_id": 16,
+        "url": "https://remotive.com/remote-jobs/software-development/fullstack-developer-us-et-2088706",
+        "stored_status": "flag",
+        "recomputed_status": "flag",
+        "recomputed_reason": "ats_domain_mismatch",
+        "consistent": true
+      },
+      {
+        "job_id": 17,
+        "url": "https://remotive.com/remote-jobs/all-others/online-data-analyst-united-states-spanish-speakers-2088704",
+        "stored_status": "flag",
+        "recomputed_status": "flag",
+        "recomputed_reason": "ats_domain_mismatch",
+        "consistent": true
+      },
+      {
+        "job_id": 18,
+        "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
+        "stored_status": "flag",
+        "recomputed_status": "flag",
+        "recomputed_reason": "ats_domain_mismatch",
+        "consistent": true
+      },
+      {
+        "job_id": 19,
+        "url": "https://remotive.com/remote-jobs/writing/copywriter-1749306",
+        "stored_status": "flag",
+        "recomputed_status": "flag",
+        "recomputed_reason": "ats_domain_mismatch",
+        "consistent": true
+      },
+      {
+        "job_id": 20,
+        "url": "https://remotive.com/remote-jobs/customer-service/customer-success-team-lead-german-speaking-2088697",
+        "stored_status": "flag",
+        "recomputed_status": "flag",
+        "recomputed_reason": "ats_domain_mismatch",
+        "consistent": true
+      },
+      {
+        "job_id": 21,
+        "url": "https://remotive.com/remote-jobs/customer-service/technical-support-operator-2088696",
+        "stored_status": "flag",
+        "recomputed_status": "flag",
+        "recomputed_reason": "ats_domain_mismatch",
+        "consistent": true
+      },
+      {
+        "job_id": 22,
+        "url": "https://remotive.com/remote-jobs/project-management/junior-project-coordinator-2088663",
+        "stored_status": "flag",
+        "recomputed_status": "flag",
+        "recomputed_reason": "ats_domain_mismatch",
+        "consistent": true
+      },
+      {
+        "job_id": 23,
+        "url": "https://www.adzuna.com/details/5645546583?utm_medium=api&utm_source=e38310a8",
+        "stored_status": "pass",
+        "recomputed_status": "pass",
+        "recomputed_reason": "clean",
+        "consistent": true
+      },
+      {
+        "job_id": 24,
+        "url": "https://www.adzuna.com/details/5654277026?utm_medium=api&utm_source=e38310a8",
+        "stored_status": "pass",
+        "recomputed_status": "pass",
+        "recomputed_reason": "clean",
+        "consistent": true
+      },
+      {
+        "job_id": 25,
+        "url": "https://www.adzuna.com/details/5655563434?utm_medium=api&utm_source=e38310a8",
+        "stored_status": "pass",
+        "recomputed_status": "pass",
+        "recomputed_reason": "clean",
+        "consistent": true
+      },
+      {
+        "job_id": 26,
+        "url": "https://www.adzuna.com/details/5239914653?utm_medium=api&utm_source=e38310a8",
+        "stored_status": "pass",
+        "recomputed_status": "pass",
+        "recomputed_reason": "clean",
+        "consistent": true
+      },
+      {
+        "job_id": 27,
+        "url": "https://www.adzuna.com/details/5650258726?utm_medium=api&utm_source=e38310a8",
+        "stored_status": "pass",
+        "recomputed_status": "pass",
+        "recomputed_reason": "clean",
+        "consistent": true
+      },
+      {
+        "job_id": 28,
+        "url": "https://www.adzuna.com/details/5624950369?utm_medium=api&utm_source=e38310a8",
+        "stored_status": "pass",
+        "recomputed_status": "pass",
+        "recomputed_reason": "clean",
+        "consistent": true
+      },
+      {
+        "job_id": 29,
+        "url": "https://www.adzuna.com/details/5600476522?utm_medium=api&utm_source=e38310a8",
+        "stored_status": "pass",
+        "recomputed_status": "pass",
+        "recomputed_reason": "clean",
+        "consistent": true
+      },
+      {
+        "job_id": 30,
+        "url": "https://www.adzuna.com/details/5607971698?utm_medium=api&utm_source=e38310a8",
+        "stored_status": "pass",
+        "recomputed_status": "pass",
+        "recomputed_reason": "clean",
+        "consistent": true
+      }
+    ]
+  },
+  "labeled_accuracy": {
+    "total_labeled": 10,
+    "correct": 5,
+    "incorrect": 5,
+    "accuracy": 0.5,
+    "false_positives": 2,
+    "false_negatives": 2,
+    "per_case_results": [
+      {
+        "url": "https://www.google.com/about/careers/",
+        "expected": "pass",
+        "actual": "flag",
+        "reason": "redirect_detected",
+        "correct": false
+      },
+      {
+        "url": "https://bit.ly/somejob",
+        "expected": "flag",
+        "actual": "flag",
+        "reason": "shortened_url; redirect_detected",
+        "correct": true
+      },
+      {
+        "url": "not-a-url",
+        "expected": "fail",
+        "actual": "fail",
+        "reason": "missing_scheme",
+        "correct": true
+      },
+      {
+        "url": "http://jobs.example.xyz/apply",
+        "expected": "flag",
+        "actual": "fail",
+        "reason": "suspicious_tld:.xyz",
+        "correct": false
+      },
+      {
+        "url": "",
+        "expected": "fail",
+        "actual": "fail",
+        "reason": "empty_url",
+        "correct": true
+      },
+      {
+        "url": "https://boards.greenhouse.io/acme/123",
+        "expected": "flag",
+        "actual": "pass",
+        "reason": "clean",
+        "correct": false
+      },
+      {
+        "url": "ftp://files.company.com/job.pdf",
+        "expected": "fail",
+        "actual": "fail",
+        "reason": "non_http_scheme",
+        "correct": true
+      },
+      {
+        "url": "https://careers.microsoft.com/job/123",
+        "expected": "pass",
+        "actual": "flag",
+        "reason": "redirect_detected",
+        "correct": false
+      },
+      {
+        "url": "https://tinyurl.com/apply123",
+        "expected": "flag",
+        "actual": "flag",
+        "reason": "shortened_url; redirect_detected",
+        "correct": true
+      },
+      {
+        "url": "https://jobs.lever.co/company/abc",
+        "expected": "flag",
+        "actual": "pass",
+        "reason": "clean",
+        "correct": false
+      }
+    ]
+  }
+}

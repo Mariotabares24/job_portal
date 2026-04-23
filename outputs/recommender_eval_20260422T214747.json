@@ -1,0 +1,1005 @@
+{
+  "timestamp": "2026-04-22T21:47:47.688641",
+  "per_profile": [
+    {
+      "profile_name": "Software Engineer",
+      "tfidf_top_n": [
+        {
+          "job_id": 123,
+          "title": "Backend Developer Internship (Remote)",
+          "company": "Springer Capital",
+          "location": "US, Illinois, Cook County, Chicago",
+          "score": 0.2679,
+          "top_terms": [
+            "backend",
+            "backend development",
+            "developer",
+            "apis",
+            "sql"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5639252991?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "tfidf"
+        },
+        {
+          "job_id": 133,
+          "title": "Java Engineer",
+          "company": "Career Mentors, LLC",
+          "location": "US, Illinois, Cook County, Chicago",
+          "score": 0.2664,
+          "top_terms": [
+            "backend development",
+            "engineer",
+            "chicago il",
+            "il",
+            "development"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5697292842?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "tfidf"
+        },
+        {
+          "job_id": 146,
+          "title": "Software Engineer Jobs in USA, IL, Chicago | Rose International Job",
+          "company": "Chicago, IL",
+          "location": "US, Illinois, Cook County, Chicago, K-Town",
+          "score": 0.2627,
+          "top_terms": [
+            "backend development",
+            "il",
+            "engineer",
+            "backend",
+            "software"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5706608045?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "tfidf"
+        },
+        {
+          "job_id": 134,
+          "title": "Lead Java Backend Engineer - AWS Cloud",
+          "company": "Diversified Services Network, Inc.",
+          "location": "US, Illinois, Cook County, Chicago",
+          "score": 0.2447,
+          "top_terms": [
+            "chicago il",
+            "il",
+            "engineer",
+            "backend",
+            "cloud"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5702625806?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "tfidf"
+        },
+        {
+          "job_id": 66,
+          "title": "Senior Software Engineer",
+          "company": "JCSI",
+          "location": "US, Illinois, Cook County, Chicago, The Gap",
+          "score": 0.2282,
+          "top_terms": [
+            "engineer",
+            "chicago il",
+            "software engineer",
+            "il",
+            "software"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5662542165?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "tfidf"
+        },
+        {
+          "job_id": 124,
+          "title": "Backend Developer Internship (Remote)",
+          "company": "Springer Capital",
+          "location": "US, Illinois, Cook County, Chicago",
+          "score": 0.2114,
+          "top_terms": [
+            "backend",
+            "backend development",
+            "developer",
+            "development"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5639252974?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "tfidf"
+        },
+        {
+          "job_id": 156,
+          "title": "Senior Software Engineer - Backend",
+          "company": "Allied Benefit Systems",
+          "location": "US, Illinois, Cook County, Chicago, West Loop",
+          "score": 0.2074,
+          "top_terms": [
+            "backend",
+            "engineer",
+            "apis",
+            "software",
+            "software engineer"
+          ],
+          "posting_url": "https://www.adzuna.com/land/ad/5679055205?se=Xig9Kr0-8RG8pp5SnrfL9Q&utm_medium=api&utm_source=e38310a8&v=8F3CE2F216846B79F1EBE3E798E974DAA3A64223",
+          "validation_status": "pass",
+          "method": "tfidf"
+        },
+        {
+          "job_id": 45,
+          "title": "Senior Software Engineer",
+          "company": "Rise Technical Recruitment",
+          "location": "US, Illinois, Cook County, Chicago",
+          "score": 0.2014,
+          "top_terms": [
+            "engineer",
+            "chicago il",
+            "software engineer",
+            "il",
+            "software"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5686620960?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "tfidf"
+        },
+        {
+          "job_id": 23,
+          "title": "Software Engineer",
+          "company": "Braven",
+          "location": "US, Illinois, Cook County, Chicago",
+          "score": 0.1981,
+          "top_terms": [
+            "chicago il",
+            "il",
+            "engineer",
+            "software engineer",
+            "chicago"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5645546583?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "tfidf"
+        },
+        {
+          "job_id": 58,
+          "title": "Advanced Software Engineer",
+          "company": "ProSight Financial Association",
+          "location": "US, Illinois, Cook County, Chicago",
+          "score": 0.1973,
+          "top_terms": [
+            "chicago il",
+            "il",
+            "engineer",
+            "software engineer",
+            "chicago"
+          ],
+          "posting_url": "https://www.adzuna.com/land/ad/5385750671?se=nPOsC70-8RGPbvN0R7HDYQ&utm_medium=api&utm_source=e38310a8&v=C2D824C59EA4C757ADBB5177644686BEE340F453",
+          "validation_status": "pass",
+          "method": "tfidf"
+        }
+      ],
+      "embeddings_top_n": [
+        {
+          "job_id": 171,
+          "title": "Software Developer",
+          "company": "Chicago, IL",
+          "location": "US, Illinois, Cook County, Chicago",
+          "score": 0.4498,
+          "top_terms": [
+            "docker",
+            "developer",
+            "backend",
+            "software",
+            "engineer"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5706591700?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "embeddings"
+        },
+        {
+          "job_id": 123,
+          "title": "Backend Developer Internship (Remote)",
+          "company": "Springer Capital",
+          "location": "US, Illinois, Cook County, Chicago",
+          "score": 0.4436,
+          "top_terms": [
+            "backend",
+            "backend development",
+            "developer",
+            "apis",
+            "sql"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5639252991?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "embeddings"
+        },
+        {
+          "job_id": 231,
+          "title": "Senior Software Engineer (.NET+ AWS)",
+          "company": "Exadel",
+          "location": "Ozork\u00f3w, Poland",
+          "score": 0.4055,
+          "top_terms": [
+            "docker",
+            "cloud",
+            "software",
+            "python",
+            "engineer"
+          ],
+          "posting_url": "https://www.themuse.com/jobs/exadel/senior-software-engineer-net-aws-39408f",
+          "validation_status": "pass",
+          "method": "embeddings"
+        },
+        {
+          "job_id": 125,
+          "title": "Backend Developer (Node, NoSQL)",
+          "company": "ITEX",
+          "location": "US, Illinois, Cook County, Chicago",
+          "score": 0.376,
+          "top_terms": [
+            "developer",
+            "backend",
+            "engineer"
+          ],
+          "posting_url": "https://www.adzuna.com/details/4959668576?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "embeddings"
+        },
+        {
+          "job_id": 146,
+          "title": "Software Engineer Jobs in USA, IL, Chicago | Rose International Job",
+          "company": "Chicago, IL",
+          "location": "US, Illinois, Cook County, Chicago, K-Town",
+          "score": 0.3751,
+          "top_terms": [
+            "backend development",
+            "il",
+            "engineer",
+            "backend",
+            "software"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5706608045?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "embeddings"
+        },
+        {
+          "job_id": 174,
+          "title": "Senior Software Engineer (Java, Quarkus)",
+          "company": "Exadel",
+          "location": "Barra do Gar\u00e7as, Brazil",
+          "score": 0.3643,
+          "top_terms": [
+            "docker",
+            "rest",
+            "development",
+            "software",
+            "engineer"
+          ],
+          "posting_url": "https://www.themuse.com/jobs/exadel/senior-software-engineer-java-quarkus",
+          "validation_status": "pass",
+          "method": "embeddings"
+        },
+        {
+          "job_id": 205,
+          "title": "Sr Applications Developer_Atlassian Cloud",
+          "company": "Uber",
+          "location": "Bangalore, India",
+          "score": 0.3483,
+          "top_terms": [
+            "apis",
+            "cloud",
+            "developer",
+            "rest",
+            "development"
+          ],
+          "posting_url": "https://www.themuse.com/jobs/uber/sr-applications-developeratlassian-cloud",
+          "validation_status": "pass",
+          "method": "embeddings"
+        },
+        {
+          "job_id": 169,
+          "title": "Software Architect- Python",
+          "company": "HUB International",
+          "location": "US, Illinois, Cook County, Chicago, Illinois Medical District",
+          "score": 0.3473,
+          "top_terms": [
+            "python",
+            "software"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5664235772?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "embeddings"
+        },
+        {
+          "job_id": 168,
+          "title": "Software Architect- Python",
+          "company": "Hub International Insurance",
+          "location": "US, Illinois, Cook County, Chicago",
+          "score": 0.3473,
+          "top_terms": [
+            "python",
+            "software"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5665961922?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "embeddings"
+        },
+        {
+          "job_id": 52,
+          "title": "Salesforce Software Engineer",
+          "company": "Resource Innovations",
+          "location": "US, Illinois, Cook County, Chicago",
+          "score": 0.3405,
+          "top_terms": [
+            "engineer",
+            "software engineer",
+            "software",
+            "development",
+            "cloud"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5694985348?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "embeddings"
+        }
+      ],
+      "coverage_unique_jobs": 18,
+      "overlap": 2,
+      "overlap_rate": 0.2,
+      "tfidf_diversity": 9,
+      "embeddings_diversity": 8
+    },
+    {
+      "profile_name": "Data Analyst",
+      "tfidf_top_n": [
+        {
+          "job_id": 83,
+          "title": "Data Analyst",
+          "company": "McMaster-Carr",
+          "location": "US, Illinois, Cook County, Chicago",
+          "score": 0.3067,
+          "top_terms": [
+            "reporting",
+            "business intelligence",
+            "data",
+            "analyst",
+            "intelligence"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5639875297?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "tfidf"
+        },
+        {
+          "job_id": 96,
+          "title": "Data Analyst-Part time",
+          "company": "ADF Medical Services Inc.",
+          "location": "US, Illinois, Cook County, Chicago",
+          "score": 0.2537,
+          "top_terms": [
+            "data",
+            "business intelligence",
+            "remote",
+            "analyst",
+            "intelligence"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5701197775?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "tfidf"
+        },
+        {
+          "job_id": 87,
+          "title": "Business Data Analyst",
+          "company": "Signature Consultants",
+          "location": "US, Illinois, Cook County, Chicago",
+          "score": 0.2264,
+          "top_terms": [
+            "visualization",
+            "data visualization",
+            "data",
+            "analyst",
+            "business"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5686622023?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "tfidf"
+        },
+        {
+          "job_id": 95,
+          "title": "Entry Level - Data Analyst",
+          "company": "ADF Medical Services Inc.",
+          "location": "US, Illinois, Cook County, Chicago, The Loop",
+          "score": 0.1965,
+          "top_terms": [
+            "analyst",
+            "data",
+            "business intelligence",
+            "analytics",
+            "intelligence"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5703456099?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "tfidf"
+        },
+        {
+          "job_id": 245,
+          "title": "Team Leader",
+          "company": "Bank of America",
+          "location": "Hyderabad, India",
+          "score": 0.1939,
+          "top_terms": [
+            "business intelligence",
+            "tableau",
+            "sql",
+            "business",
+            "data"
+          ],
+          "posting_url": "https://www.themuse.com/jobs/bankofamerica/team-leader-45cc65",
+          "validation_status": "pass",
+          "method": "tfidf"
+        },
+        {
+          "job_id": 232,
+          "title": "WFM Mapping Analyst",
+          "company": "DoorDash",
+          "location": "Mexico City, Mexico",
+          "score": 0.1794,
+          "top_terms": [
+            "reporting",
+            "data",
+            "analytics",
+            "excel",
+            "data visualization"
+          ],
+          "posting_url": "https://www.themuse.com/jobs/doordash/wfm-mapping-analyst",
+          "validation_status": "pass",
+          "method": "tfidf"
+        },
+        {
+          "job_id": 289,
+          "title": "Director, Growth Journey Data & Analytics",
+          "company": "Unum Group",
+          "location": "Chattanooga, TN",
+          "score": 0.179,
+          "top_terms": [
+            "data",
+            "analytics",
+            "business",
+            "analyst data",
+            "reporting"
+          ],
+          "posting_url": "https://www.themuse.com/jobs/unumgroup/director-growth-journey-data-analytics",
+          "validation_status": "flag",
+          "method": "tfidf"
+        },
+        {
+          "job_id": 119,
+          "title": "Senior Data Analyst (Healthcare Finance)",
+          "company": "Tendo",
+          "location": "US, Illinois, Cook County, Chicago",
+          "score": 0.1737,
+          "top_terms": [
+            "reporting",
+            "data",
+            "analyst",
+            "analytics"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5510682924?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "tfidf"
+        },
+        {
+          "job_id": 111,
+          "title": "Data Analyst (Data Archival-Compliance & Security)",
+          "company": "Capgemini",
+          "location": "US, Illinois, Cook County, Chicago, Illinois Medical District",
+          "score": 0.1692,
+          "top_terms": [
+            "data",
+            "analyst data",
+            "analyst",
+            "business"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5509692930?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "tfidf"
+        },
+        {
+          "job_id": 115,
+          "title": "Data Analyst, Measurement Science, Ads",
+          "company": "Uber",
+          "location": "US, Illinois, Cook County, Chicago, Illinois Medical District",
+          "score": 0.1666,
+          "top_terms": [
+            "reporting",
+            "data",
+            "analyst",
+            "analytics",
+            "sql"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5696146522?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "tfidf"
+        }
+      ],
+      "embeddings_top_n": [
+        {
+          "job_id": 96,
+          "title": "Data Analyst-Part time",
+          "company": "ADF Medical Services Inc.",
+          "location": "US, Illinois, Cook County, Chicago",
+          "score": 0.6072,
+          "top_terms": [
+            "data",
+            "business intelligence",
+            "remote",
+            "analyst",
+            "intelligence"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5701197775?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "embeddings"
+        },
+        {
+          "job_id": 78,
+          "title": "Data Analyst",
+          "company": "Methode Electronics",
+          "location": "US, Illinois, Cook County, Chicago",
+          "score": 0.5781,
+          "top_terms": [
+            "data",
+            "analyst",
+            "analytics"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5658772926?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "embeddings"
+        },
+        {
+          "job_id": 79,
+          "title": "Data Analyst",
+          "company": "RxBenefits",
+          "location": "US, Illinois, Cook County, Chicago, Illinois Medical District",
+          "score": 0.5726,
+          "top_terms": [
+            "analyst data",
+            "data",
+            "analyst",
+            "remote"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5706571293?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "embeddings"
+        },
+        {
+          "job_id": 83,
+          "title": "Data Analyst",
+          "company": "McMaster-Carr",
+          "location": "US, Illinois, Cook County, Chicago",
+          "score": 0.5439,
+          "top_terms": [
+            "reporting",
+            "business intelligence",
+            "data",
+            "analyst",
+            "intelligence"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5639875297?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "embeddings"
+        },
+        {
+          "job_id": 100,
+          "title": "Senior Performance Data Analyst",
+          "company": "Zurich NA",
+          "location": "US, Illinois, Cook County, Chicago, Illinois Medical District",
+          "score": 0.5427,
+          "top_terms": [
+            "analyst",
+            "data"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5672527883?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "embeddings"
+        },
+        {
+          "job_id": 110,
+          "title": "Remote Product/Data Analyst",
+          "company": "Insight Global",
+          "location": "US, Illinois, Cook County, Chicago, Illinois Medical District",
+          "score": 0.5319,
+          "top_terms": [
+            "tableau",
+            "analytics",
+            "data",
+            "remote",
+            "analyst"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5686398854?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "embeddings"
+        },
+        {
+          "job_id": 74,
+          "title": "Data Analyst",
+          "company": "Harris & Harris",
+          "location": "US, Illinois, Cook County, Chicago, The Loop",
+          "score": 0.5007,
+          "top_terms": [
+            "data",
+            "analyst"
+          ],
+          "posting_url": "https://www.adzuna.com/land/ad/5689556364?se=nDZqGr0-8RG8pp5SnrfL9Q&utm_medium=api&utm_source=e38310a8&v=7E8BD0A90D98EF6D2410C707C3B6935DA290A293",
+          "validation_status": "pass",
+          "method": "embeddings"
+        },
+        {
+          "job_id": 91,
+          "title": "Sales Data Analyst",
+          "company": "World's Finest Chocolate",
+          "location": "US, Illinois, Cook County, Chicago",
+          "score": 0.4989,
+          "top_terms": [
+            "reporting",
+            "data",
+            "analyst"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5674925100?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "embeddings"
+        },
+        {
+          "job_id": 75,
+          "title": "Data Analyst",
+          "company": "Harris & Harris",
+          "location": "US, Illinois, Cook County, Chicago, The Loop",
+          "score": 0.4943,
+          "top_terms": [
+            "data",
+            "analyst"
+          ],
+          "posting_url": "https://www.adzuna.com/land/ad/5330784972?se=nDZqGr0-8RG8pp5SnrfL9Q&utm_medium=api&utm_source=e38310a8&v=DF649C4A27216FABF016C29A96F5A100A2E93402",
+          "validation_status": "pass",
+          "method": "embeddings"
+        },
+        {
+          "job_id": 115,
+          "title": "Data Analyst, Measurement Science, Ads",
+          "company": "Uber",
+          "location": "US, Illinois, Cook County, Chicago, Illinois Medical District",
+          "score": 0.4905,
+          "top_terms": [
+            "reporting",
+            "data",
+            "analyst",
+            "analytics",
+            "sql"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5696146522?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "embeddings"
+        }
+      ],
+      "coverage_unique_jobs": 17,
+      "overlap": 3,
+      "overlap_rate": 0.3,
+      "tfidf_diversity": 9,
+      "embeddings_diversity": 9
+    },
+    {
+      "profile_name": "Entry Level Researcher",
+      "tfidf_top_n": [
+        {
+          "job_id": 95,
+          "title": "Entry Level - Data Analyst",
+          "company": "ADF Medical Services Inc.",
+          "location": "US, Illinois, Cook County, Chicago, The Loop",
+          "score": 0.3293,
+          "top_terms": [
+            "entry level",
+            "entry",
+            "level",
+            "remote"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5703456099?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "tfidf"
+        },
+        {
+          "job_id": 63,
+          "title": "Lead Software Engineer",
+          "company": "University of Chicago",
+          "location": "US, Illinois, Cook County, Chicago",
+          "score": 0.2822,
+          "top_terms": [
+            "research"
+          ],
+          "posting_url": "https://www.adzuna.com/land/ad/5663700871?se=nPOsC70-8RGPbvN0R7HDYQ&utm_medium=api&utm_source=e38310a8&v=9DAB217DBFBEF047FA83193C8A780A363EBEB25C",
+          "validation_status": "pass",
+          "method": "tfidf"
+        },
+        {
+          "job_id": 107,
+          "title": "Market Research Data Analyst",
+          "company": "James Hardie",
+          "location": "US, Illinois, Cook County, Chicago",
+          "score": 0.1886,
+          "top_terms": [
+            "research"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5691730384?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "tfidf"
+        },
+        {
+          "job_id": 237,
+          "title": "Machine Learning Intern (PhD) - Summer 2026",
+          "company": "DoorDash",
+          "location": "New York, NY; San Francisco, CA; Seattle, WA; Sunnyvale, CA",
+          "score": 0.157,
+          "top_terms": [
+            "research",
+            "machine learning",
+            "machine",
+            "intern",
+            "nlp"
+          ],
+          "posting_url": "https://www.themuse.com/jobs/doordash/machine-learning-intern-phd-summer-2026",
+          "validation_status": "flag",
+          "method": "tfidf"
+        },
+        {
+          "job_id": 22,
+          "title": "Junior Project Coordinator",
+          "company": "C4Media Inc.",
+          "location": "Brazil, Argentina",
+          "score": 0.1185,
+          "top_terms": [
+            "learning",
+            "entry",
+            "research",
+            "remote",
+            "entry level"
+          ],
+          "posting_url": "https://remotive.com/remote-jobs/project-management/junior-project-coordinator-2088663",
+          "validation_status": "flag",
+          "method": "tfidf"
+        },
+        {
+          "job_id": 11,
+          "title": "Online Data Analyst United States",
+          "company": "TELUS Digital",
+          "location": "USA",
+          "score": 0.1083,
+          "top_terms": [
+            "research",
+            "learning",
+            "machine learning",
+            "machine"
+          ],
+          "posting_url": "https://remotive.com/remote-jobs/all-others/online-data-analyst-united-states-2088710",
+          "validation_status": "flag",
+          "method": "tfidf"
+        },
+        {
+          "job_id": 17,
+          "title": "Online Data Analyst (United States/Spanish speakers)",
+          "company": "TELUS Digital",
+          "location": "USA",
+          "score": 0.1077,
+          "top_terms": [
+            "research",
+            "learning",
+            "machine learning",
+            "machine"
+          ],
+          "posting_url": "https://remotive.com/remote-jobs/all-others/online-data-analyst-united-states-spanish-speakers-2088704",
+          "validation_status": "flag",
+          "method": "tfidf"
+        },
+        {
+          "job_id": 208,
+          "title": "Principal Engineer - Marketplace",
+          "company": "Uber",
+          "location": "Sunnyvale, CA",
+          "score": 0.1065,
+          "top_terms": [
+            "research",
+            "learning",
+            "machine learning",
+            "machine",
+            "level"
+          ],
+          "posting_url": "https://www.themuse.com/jobs/uber/principal-engineer-marketplace-ff9d53",
+          "validation_status": "pass",
+          "method": "tfidf"
+        },
+        {
+          "job_id": 235,
+          "title": "Senior Machine Learning Engineer| Uber Direct",
+          "company": "Uber",
+          "location": null,
+          "score": 0.1022,
+          "top_terms": [
+            "machine learning",
+            "machine",
+            "learning",
+            "python"
+          ],
+          "posting_url": "https://www.themuse.com/jobs/uber/senior-machine-learning-engineer-uber-direct",
+          "validation_status": "flag",
+          "method": "tfidf"
+        },
+        {
+          "job_id": 276,
+          "title": "Senior Machine Learning Engineer - Rider Pricing & Incentives",
+          "company": "Uber",
+          "location": null,
+          "score": 0.0959,
+          "top_terms": [
+            "learning",
+            "machine learning",
+            "machine",
+            "python"
+          ],
+          "posting_url": "https://www.themuse.com/jobs/uber/senior-machine-learning-engineer-rider-pricing-incentives",
+          "validation_status": "flag",
+          "method": "tfidf"
+        }
+      ],
+      "embeddings_top_n": [
+        {
+          "job_id": 237,
+          "title": "Machine Learning Intern (PhD) - Summer 2026",
+          "company": "DoorDash",
+          "location": "New York, NY; San Francisco, CA; Seattle, WA; Sunnyvale, CA",
+          "score": 0.4981,
+          "top_terms": [
+            "research",
+            "machine learning",
+            "machine",
+            "intern",
+            "nlp"
+          ],
+          "posting_url": "https://www.themuse.com/jobs/doordash/machine-learning-intern-phd-summer-2026",
+          "validation_status": "flag",
+          "method": "embeddings"
+        },
+        {
+          "job_id": 184,
+          "title": "Senior Data Engineer (ADB, Python)",
+          "company": "Exadel",
+          "location": "F\u0103g\u0103ra\u0219, Romania; Kazanlak, Bulgaria; Nurota, Uzbekistan; Ozork\u00f3w, Poland; Zestap\u2019oni, Georgia",
+          "score": 0.4568,
+          "top_terms": [
+            "python",
+            "learning",
+            "remote",
+            "level"
+          ],
+          "posting_url": "https://www.themuse.com/jobs/exadel/senior-data-engineer-adb-python-ecfdcc",
+          "validation_status": "pass",
+          "method": "embeddings"
+        },
+        {
+          "job_id": 169,
+          "title": "Software Architect- Python",
+          "company": "HUB International",
+          "location": "US, Illinois, Cook County, Chicago, Illinois Medical District",
+          "score": 0.4188,
+          "top_terms": [
+            "python"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5664235772?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "embeddings"
+        },
+        {
+          "job_id": 168,
+          "title": "Software Architect- Python",
+          "company": "Hub International Insurance",
+          "location": "US, Illinois, Cook County, Chicago",
+          "score": 0.4188,
+          "top_terms": [
+            "python"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5665961922?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "embeddings"
+        },
+        {
+          "job_id": 288,
+          "title": "Staff Machine Learning Engineer - Ranking & Recommendations (Generative AI)",
+          "company": "Uber",
+          "location": "Sunnyvale, CA",
+          "score": 0.4148,
+          "top_terms": [
+            "machine learning",
+            "learning",
+            "machine",
+            "review",
+            "python"
+          ],
+          "posting_url": "https://www.themuse.com/jobs/uber/staff-machine-learning-engineer-ranking-recommendations-generative-ai",
+          "validation_status": "flag",
+          "method": "embeddings"
+        },
+        {
+          "job_id": 27,
+          "title": "Software Engineer",
+          "company": "Morningstar",
+          "location": "US, Illinois, Cook County, Chicago",
+          "score": 0.3927,
+          "top_terms": [
+            "python"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5650258726?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "embeddings"
+        },
+        {
+          "job_id": 115,
+          "title": "Data Analyst, Measurement Science, Ads",
+          "company": "Uber",
+          "location": "US, Illinois, Cook County, Chicago, Illinois Medical District",
+          "score": 0.3912,
+          "top_terms": [
+            "python"
+          ],
+          "posting_url": "https://www.adzuna.com/details/5696146522?utm_medium=api&utm_source=e38310a8",
+          "validation_status": "pass",
+          "method": "embeddings"
+        },
+        {
+          "job_id": 235,
+          "title": "Senior Machine Learning Engineer| Uber Direct",
+          "company": "Uber",
+          "location": null,
+          "score": 0.3647,
+          "top_terms": [
+            "machine learning",
+            "machine",
+            "learning",
+            "python"
+          ],
+          "posting_url": "https://www.themuse.com/jobs/uber/senior-machine-learning-engineer-uber-direct",
+          "validation_status": "flag",
+          "method": "embeddings"
+        },
+        {
+          "job_id": 18,
+          "title": "Freelance Writer",
+          "company": "IAPWE",
+          "location": "Worldwide",
+          "score": 0.3497,
+          "top_terms": [
+            "writing"
+          ],
+          "posting_url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
+          "validation_status": "flag",
+          "method": "embeddings"
+        },
+        {
+          "job_id": 11,
+          "title": "Online Data Analyst United States",
+          "company": "TELUS Digital",
+          "location": "USA",
+          "score": 0.349,
+          "top_terms": [
+            "research",
+            "learning",
+            "machine learning",
+            "machine"
+          ],
+          "posting_url": "https://remotive.com/remote-jobs/all-others/online-data-analyst-united-states-2088710",
+          "validation_status": "flag",
+          "method": "embeddings"
+        }
+      ],
+      "coverage_unique_jobs": 17,
+      "overlap": 3,
+      "overlap_rate": 0.3,
+      "tfidf_diversity": 7,
+      "embeddings_diversity": 8
+    }
+  ],
+  "aggregates": {
+    "avg_overlap": 2.67,
+    "avg_tfidf_diversity": 8.33,
+    "avg_embeddings_diversity": 8.33
+  }
+}

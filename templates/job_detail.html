@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% block title %}{{ job['title'] or 'Job' }} — Job Portal{% endblock %}
+{% block title %}{{ job['title'] or 'Job' }} - Job Portal{% endblock %}
 {% block content %}
 <a href="{{ url_for('jobs_list') }}" style="font-size: 13px; color: #6b7280; margin-bottom: 16px; display: inline-block;">&larr; Back to jobs</a>
 
@@ -15,10 +15,10 @@
         <dd><span class="source-label">{{ job['source'] }}</span></dd>
 
         <dt>Source ID</dt>
-        <dd>{{ job['source_job_id'] or '—' }}</dd>
+        <dd>{{ job['source_job_id'] or '-' }}</dd>
 
         <dt>Date posted</dt>
-        <dd>{{ job['date_posted'] or '—' }}</dd>
+        <dd>{{ job['date_posted'] or '-' }}</dd>
 
         <dt>Ingested</dt>
         <dd>{{ job['ingestion_timestamp'] }}</dd>
@@ -28,31 +28,33 @@
             {% if job['posting_url'] %}
             <a href="{{ job['posting_url'] }}" target="_blank" rel="noopener">{{ job['posting_url'] }}</a>
             {% else %}
-            —
+            -
             {% endif %}
         </dd>
 
         <dt>Validation</dt>
         <dd>
             <span class="status-dot {{ job['validation_status'] or '' }}"></span>
-            {{ job['validation_status'] or '—' }}
+            {{ job['validation_status'] or '-' }}
             {% if job['validation_reason'] %}
             <span style="color: #9ca3af; font-size: 12px;">&mdash; {{ job['validation_reason'] }}</span>
             {% endif %}
         </dd>
 
         <dt>Description hash</dt>
-        <dd style="font-family: monospace; font-size: 12px;">{{ job['description_hash'] or '—' }}</dd>
+        <dd style="font-family: monospace; font-size: 12px;">{{ job['description_hash'] or '-' }}</dd>
 
         <dt>Chain status</dt>
         <dd>
             <span class="status-dot {{ job['chain_log_status'] or '' }}"></span>
-            {{ job['chain_log_status'] or '—' }}
+            {{ job['chain_log_status'] or '-' }}
         </dd>
 
         <dt>TX hash</dt>
-        <dd style="font-family: monospace; font-size: 12px;">{{ job['tx_hash'] or '—' }}</dd>
+        <dd style="font-family: monospace; font-size: 12px;">{{ job['tx_hash'] or '-' }}</dd>
     </dl>
+
+    <a href="{{ url_for('job_integrity', job_id=job['id']) }}" class="integrity-link">View integrity certificate &rarr;</a>
 </div>
 
 {% if job['description'] %}

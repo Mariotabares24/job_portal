@@ -11,6 +11,7 @@ from flask import Flask, render_template, request, jsonify
 from config import DATABASE_PATH
 from database.db import get_connection, init_db, get_job_counts
 from recommendation.recommender import recommend
+from blockchain.logger import generate_integrity_report
 
 app = Flask(__name__)
 
@@ -116,6 +117,37 @@ def job_detail(job_id):
     if not job:
         return "Job not found", 404
     return render_template("job_detail.html", job=job)
+
+
+@app.route("/job/<int:job_id>/integrity")
+def job_integrity(job_id):
+    conn = get_connection()
+    job = conn.execute("SELECT * FROM jobs WHERE id = ?", (job_id,)).fetchone()
+    conn.close()
+    if not job:
+        return "Job not found", 404
+
+    try:
+        report = generate_integrity_report(job_id)
+    except Exception as e:
+        report = {
+            "job_id": job_id,
+            "title": job["title"],
+            "company": job["company"],
+            "source": job["source"],
+            "ingestion_timestamp": job["ingestion_timestamp"],
+            "validation_status": job["validation_status"],
+            "validation_reason": job["validation_reason"],
+            "description_hash_local": "",
+            "description_hash_onchain": "",
+            "hash_match": False,
+            "tx_hash": job["tx_hash"],
+            "chain_log_status": job["chain_log_status"],
+            "integrity_status": "unlogged",
+            "error": f"Chain read failed: {e}",
+        }
+
+    return render_template("integrity.html", report=report, job=job)
 
 
 if __name__ == "__main__":
